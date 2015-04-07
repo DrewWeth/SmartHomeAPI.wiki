@@ -6,7 +6,7 @@
 
 **URL** https://smarthomeapi.herokuapp.com/data/get
 
-This url returns either an object (in curly braces '{}') or an array of objects if category parameter is not supplied.
+_This url returns either an object (in curly braces '{}') or an array of objects if category parameter is not supplied._
 
 Parameters | Type | Notes
 --- | --- | ---
@@ -26,7 +26,7 @@ https://smarthomeapi.herokuapp.com/data/get?address=1
 
 **URL** https://smarthomeapi.herokuapp.com/data/post
 
-This url creates a new object or updates an existing object with matching address and category attributes. This object is updated with the value parameter.
+_This url creates a new object or updates an existing object with matching address and category attributes. This object is updated with the value parameter._
 
 Parameters | Type | Notes
 --- | --- | ---
