@@ -1,23 +1,38 @@
 Welcome to the SmartHomeAPI wiki!
 
 
-Usage
+# Usage
 
 
 
-To GET data
-https://smarthomeapi.herokuapp.com/data/get
+### To GET data
 
-Parameters | Type
---- | ---
- address | integer
- category | string (case insensitive)
- value | string
+**URL** https://smarthomeapi.herokuapp.com/data/get
+
+Parameters | Type | Notes
+--- | --- | ---
+ address | integer | required
+ category | string (case insensitive) | **optional**
 
 
-To POST data
-https://smarthomeapi.herokuapp.com/data/post
+**Examples**
 
-parameters
-address=1
-category=1
+https://smarthomeapi.herokuapp.com/data/get?address=1&category=test
+
+https://smarthomeapi.herokuapp.com/data/get?address=1
+
+---
+
+### To POST data
+
+**URL** https://smarthomeapi.herokuapp.com/data/post
+
+Parameters | Type | Notes
+--- | --- | ---
+ address | integer | required
+ category | string (case insensitive) | required
+value | string | required
+
+**Examples**
+
+https://smarthomeapi.herokuapp.com/data/post?address=1&category=test&value=hey
