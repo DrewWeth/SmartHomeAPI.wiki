@@ -1,7 +1,4 @@
-Welcome to the SmartHomeAPI wiki!
-
-
-# Usage
+# SmartHomeAPI Usage
 
 
 
